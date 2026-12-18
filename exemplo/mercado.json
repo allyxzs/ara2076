@@ -1,0 +1,65 @@
+{
+ "reference_date": "2026-12-18",
+ "fee_pct": 12,
+ "goods": [
+  {
+   "name": "Dragon skin",
+   "seller": "Mira",
+   "price": 120,
+   "sales": 340
+  },
+  {
+   "name": "Castle plot",
+   "seller": "Guild Atlas",
+   "price": 900,
+   "sales": 45
+  },
+  {
+   "name": "Emote pack",
+   "seller": "Mira",
+   "price": 25,
+   "sales": 1200
+  },
+  {
+   "name": "Rare mount",
+   "seller": "Kaito",
+   "price": 450,
+   "sales": 80
+  },
+  {
+   "name": "Starter kit",
+   "seller": "Studio Verde",
+   "price": 15,
+   "sales": 5000
+  }
+ ],
+ "jobs": [
+  {
+   "role": "World builder",
+   "hours": 30,
+   "pay": 600
+  },
+  {
+   "role": "Event host",
+   "hours": 12,
+   "pay": 300
+  },
+  {
+   "role": "Moderator",
+   "hours": 20,
+   "pay": 260
+  },
+  {
+   "role": "Asset artist",
+   "hours": 25,
+   "pay": 875
+  }
+ ],
+ "governance": {
+  "voting": true,
+  "transparent_treasury": true,
+  "appeal_process": false,
+  "term_limits": false,
+  "open_rules": true
+ }
+}
